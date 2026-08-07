@@ -6,15 +6,24 @@
     },
     "id": "bananchikireal.ldm-indicator",
     "name": "LDM Indicator",
-    "version": "v1.3.2",
+    "version": "v1.3.3",
     "developer": "BANANCHIKIREAL",
     "description": "Shows whether Low Detail Mode is enabled or disabled on level cards and the level information screen.",
+    "links": {
+        "homepage": "https://ldm-indicator.vercel.app",
+        "source": "https://github.com/BANANCHIKIREAL/ldm-indicator",
+        "community": "https://discord.gg/Knh3YUUR3"
+    },
     "tags": [
         "interface",
         "utility",
         "offline"
     ],
     "dependencies": {
+        "bananchikireal.developer-badges": {
+            "version": ">=v1.2.2",
+            "required": true
+        },
         "eclipse.eclipse-menu": {
             "version": ">=1.9.4",
             "required": false

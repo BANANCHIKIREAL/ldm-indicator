@@ -1,3 +1,7 @@
+# v1.3.3
+
+- Added BANANCHIKIREAL Badges API as a required dependency for developer badge integration.
+
 # v1.3.2
 
 - Added platform targets for Windows and Android.
