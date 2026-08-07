@@ -1,0 +1,140 @@
+{
+    "geode": "5.8.2",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081"
+    },
+    "id": "bananchikireal.ldm-indicator",
+    "name": "LDM Indicator",
+    "version": "v1.3.2",
+    "developer": "BANANCHIKIREAL",
+    "description": "Shows whether Low Detail Mode is enabled or disabled on level cards and the level information screen.",
+    "tags": [
+        "interface",
+        "utility",
+        "offline"
+    ],
+    "dependencies": {
+        "eclipse.eclipse-menu": {
+            "version": ">=1.9.4",
+            "required": false
+        },
+        "thesillydoggo.qolmod": {
+            "version": ">=2.8.6",
+            "required": false
+        }
+    },
+    "resources": {
+        "files": [
+            "resources/qol-icon.png"
+        ]
+    },
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enable Indicator",
+            "description": "Show the LDM indicator on level cards and the level information screen.",
+            "default": true
+        },
+        "click-to-toggle": {
+            "type": "bool",
+            "name": "Click to Toggle LDM",
+            "description": "Allow clicking the indicator on level cards and the level information screen to switch LDM on or off.",
+            "default": false,
+            "enable-if": "enabled"
+        },
+        "white-background": {
+            "type": "bool",
+            "name": "White Background",
+            "description": "Use a white indicator background with dark text instead of green and red backgrounds.",
+            "default": false,
+            "enable-if": "enabled"
+        },
+        "position-x": {
+            "type": "int",
+            "name": "Position X (%)",
+            "description": "Horizontal position of the indicator on the level information screen.",
+            "default": 50,
+            "min": 0,
+            "max": 90,
+            "enable-if": "enabled",
+            "control": {
+                "arrows": true,
+                "arrow-step": 1,
+                "big-arrows": true,
+                "big-arrow-step": 10,
+                "slider": true,
+                "slider-step": 1,
+                "input": true
+            }
+        },
+        "position-y": {
+            "type": "int",
+            "name": "Position Y (%)",
+            "description": "Vertical position of the indicator on the level information screen, measured from the bottom.",
+            "default": 78,
+            "min": 0,
+            "max": 90,
+            "enable-if": "enabled",
+            "control": {
+                "arrows": true,
+                "arrow-step": 1,
+                "big-arrows": true,
+                "big-arrow-step": 10,
+                "slider": true,
+                "slider-step": 1,
+                "input": true
+            }
+        },
+        "show-on-level-cards": {
+            "type": "bool",
+            "name": "Show on Level Cards",
+            "description": "Show the LDM indicator on level cards in level lists.",
+            "default": false,
+            "enable-if": "enabled"
+        },
+        "anchor-cards-to-view": {
+            "type": "bool",
+            "name": "Anchor Above View Button",
+            "description": "Keep the level-card indicator centered directly above the View Level button.",
+            "default": true,
+            "enable-if": "enabled && show-on-level-cards"
+        },
+        "card-position-x": {
+            "type": "int",
+            "name": "Manual Card Position X (%)",
+            "description": "Manual horizontal card position used when View-button anchoring is disabled.",
+            "default": 88,
+            "min": 0,
+            "max": 100,
+            "enable-if": "enabled && show-on-level-cards && !anchor-cards-to-view",
+            "control": {
+                "arrows": true,
+                "arrow-step": 1,
+                "big-arrows": true,
+                "big-arrow-step": 10,
+                "slider": true,
+                "slider-step": 1,
+                "input": true
+            }
+        },
+        "card-position-y": {
+            "type": "int",
+            "name": "Manual Card Position Y (%)",
+            "description": "Manual vertical card position used when View-button anchoring is disabled.",
+            "default": 85,
+            "min": 0,
+            "max": 100,
+            "enable-if": "enabled && show-on-level-cards && !anchor-cards-to-view",
+            "control": {
+                "arrows": true,
+                "arrow-step": 1,
+                "big-arrows": true,
+                "big-arrow-step": 10,
+                "slider": true,
+                "slider-step": 1,
+                "input": true
+            }
+        }
+    }
+}
